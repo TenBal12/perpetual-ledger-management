@@ -1,0 +1,23 @@
+[project]
+name = "perpetual-ledger-management"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/perpetual-ledger-management/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.perpetual-ledger-management]
+path = "contracts/perpetual-ledger-management.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
